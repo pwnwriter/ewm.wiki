@@ -24,6 +24,7 @@
 | `MOD` + `c`                | kill window                       |
 | `MOD` + `1-6`              | desktop swap                      |
 | `MOD` + `Shift` +`1-6`     | send window to desktop            |
+| `MOD` + `Shift` +`q`       | kill ewm                          |
 | `Alt` + `TAB (alt-tab)`    | focus cycle                       |
 
 
