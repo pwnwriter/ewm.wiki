@@ -33,6 +33,8 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 ### FYI
 
 - If you face any problem or get any error, you can create an issue & i'll try to help.
+- If you can improve it, sure..
 - You can add your custom scripts in [swpb](https://github.com/pwnwriter/ewm/blob/main/src/swpb) with arguments as you wish.
 - Have Fun, Share this repository with your friends.
+.
 
