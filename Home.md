@@ -24,6 +24,11 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 1). [Installation](https://github.com/pwnwriter/ewm/wiki/installation) <br>
 2). [keybindings](https://github.com/pwnwriter/ewm/wiki/Keybindings)
 
+### Thanks
+
+- [Suckless Team ](https://suckless.org)
+- [Dylan Arps](https://github.com/dylanaraps)
+- [mrsafalpiya](https://github.com/mrsafalpiya)
 
 ### FYI
 
