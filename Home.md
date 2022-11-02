@@ -29,6 +29,7 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 - [Suckless Team ](https://suckless.org)
 - [Dylan Arps](https://github.com/dylanaraps)
 - [mrsafalpiya](https://github.com/mrsafalpiya)
+- [castor](https://github.com/whoisyoges)
 
 ### FYI
 
