@@ -15,6 +15,7 @@
 | `MOD` + `Alt` + `j`        | split window to down              |
 | `MOD` + `Alt` + `k`        | split window to up                |
 | `MOD` + `Alt` + `l`        | split window to left              |
+| `MOD` + `grave key`                | Toggle scratchpad                 |
 | `MOD` + `f`                | maximize toggle                   |
 | `MOD` + `r`                | resize window(touchpads)          |
 | `MOD` + `x`                | powermenu (shutdown/reboot/sleep) |
