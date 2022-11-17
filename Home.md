@@ -18,6 +18,7 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 - Window spliting
 - Powermenus `[ pure sh script ]`
 - Screenshot using imagemagick 
+- Scratchpads (st)
 
 
 ### More
