@@ -19,7 +19,7 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 - Powermenus `[ pure sh script ]`
 - Screenshot using imagemagick 
 - Scratchpads (st)
-
+- rounded corners
 
 ### More
 1). [Installation](https://github.com/pwnwriter/ewm/wiki/installation) <br>
