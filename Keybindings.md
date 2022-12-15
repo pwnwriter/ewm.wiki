@@ -18,7 +18,7 @@
 | `MOD` + `grave key`                | Toggle scratchpad                 |
 | `MOD` + `f`                | maximize toggle                   |
 | `MOD` + `r`                | resize window(touchpads)          |
-| `MOD` + `x`                | powermenu (shutdown/reboot/sleep) |
+| `MOD` + `Shift` + `x`                | powermenu (shutdown/reboot/sleep) |
 | `MOD` + `p`                | Take current window screenshot    |
 | `Mod` + `Shift` + `p`      | Take ss with selection menu       |
 | `MOD` + `x`                | center window                     |
