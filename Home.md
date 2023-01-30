@@ -21,6 +21,9 @@ its masters. It has sane keybindings to remember. It exists just to make things 
 - Scratchpads (st)
 - rounded corners
 
+Note:
+All the features associated with `swpb` script has been moved from [`main`](https://github.com/pwnwriter/ewm/tree/main) branch to [`rice`](https://github.com/pwnwriter/ewm/tree/rice) branch !!
+
 ### More
 1). [Installation](https://github.com/pwnwriter/ewm/wiki/installation) <br>
 2). [keybindings](https://github.com/pwnwriter/ewm/wiki/Keybindings)
